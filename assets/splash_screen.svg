@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1242 2688">
+  <!-- Gradient background matching the app's blue theme -->
+  <defs>
+    <linearGradient id="splashGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0095FF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#007AFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0056CC;stop-opacity:1" />
+    </linearGradient>
+    <filter id="logoShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/>
+      <feOffset dx="0" dy="20" result="offsetblur"/>
+      <feFlood flood-color="#000000" flood-opacity="0.3"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect x="0" y="0" width="1242" height="2688" fill="url(#splashGradient)"/>
+  
+  <!-- Pattern overlay for visual interest -->
+  <defs>
+    <pattern id="dots" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1242" height="2688" fill="url(#dots)"/>
+  
+  <!-- Main logo centered -->
+  <g transform="translate(621, 1100)" filter="url(#logoShadow)">
+    <!-- White circle background -->
+    <circle cx="0" cy="0" r="200" fill="white"/>
+    
+    <!-- Speech bubbles -->
+    <!-- Left bubble (EN) -->
+    <g transform="translate(-100, -50)">
+      <rect x="0" y="0" width="90" height="60" rx="30" fill="#007AFF"/>
+      <polygon points="10,60 30,60 20,76" fill="#007AFF"/>
+      <text x="45" y="40" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="white">EN</text>
+    </g>
+    
+    <!-- Right bubble (KO) -->
+    <g transform="translate(10, 30)">
+      <rect x="0" y="0" width="90" height="60" rx="30" fill="#007AFF"/>
+      <polygon points="60,60 80,60 70,76" fill="#007AFF"/>
+      <text x="45" y="40" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="white">한국</text>
+    </g>
+    
+    <!-- Bidirectional arrow -->
+    <g transform="translate(0, 0)">
+      <line x1="-35" y1="0" x2="35" y2="0" stroke="#007AFF" stroke-width="6" stroke-linecap="round"/>
+      <polygon points="-42,-10 -35,0 -42,10" fill="#007AFF"/>
+      <polygon points="42,-10 35,0 42,10" fill="#007AFF"/>
+    </g>
+  </g>
+  
+  <!-- App name -->
+  <text x="621" y="1450" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="72" font-weight="700" text-anchor="middle" fill="white">Cosmos Translate</text>
+  
+  <!-- Tagline -->
+  <text x="621" y="1520" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="36" font-weight="400" text-anchor="middle" fill="white" opacity="0.9">Bridging Languages in Real Time</text>
+  
+  <!-- Loading indicator at bottom -->
+  <g transform="translate(621, 2400)">
+    <circle cx="-40" cy="0" r="8" fill="white" opacity="0.3"/>
+    <circle cx="0" cy="0" r="8" fill="white" opacity="0.6"/>
+    <circle cx="40" cy="0" r="8" fill="white" opacity="0.9"/>
+  </g>
+</svg>

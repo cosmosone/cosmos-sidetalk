@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Gradient background -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0095FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0056CC;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="10" result="offsetblur"/>
+      <feFlood flood-color="#000000" flood-opacity="0.2"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Rounded square background -->
+  <rect x="0" y="0" width="1024" height="1024" rx="230" fill="url(#bgGradient)"/>
+  
+  <!-- Speech bubbles with better positioning -->
+  <!-- Top bubble (EN) -->
+  <g transform="translate(250, 320)" filter="url(#shadow)">
+    <rect x="0" y="0" width="250" height="160" rx="80" fill="white"/>
+    <polygon points="30,160 90,160 60,210" fill="white"/>
+    <text x="125" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="72" font-weight="700" text-anchor="middle" fill="#0056CC">EN</text>
+  </g>
+  
+  <!-- Bottom bubble (KO) -->
+  <g transform="translate(524, 540)" filter="url(#shadow)">
+    <rect x="0" y="0" width="250" height="160" rx="80" fill="white"/>
+    <polygon points="160,160 220,160 190,210" fill="white"/>
+    <text x="125" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="72" font-weight="700" text-anchor="middle" fill="#0056CC">한국</text>
+  </g>
+  
+  <!-- Centered bidirectional arrow -->
+  <g transform="translate(512, 512)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="80" fill="white" opacity="0.95"/>
+    <line x1="-40" y1="0" x2="40" y2="0" stroke="#0056CC" stroke-width="12" stroke-linecap="round"/>
+    <polygon points="-48,-15 -40,0 -48,15" fill="#0056CC"/>
+    <polygon points="48,-15 40,0 48,15" fill="#0056CC"/>
+  </g>
+</svg>
